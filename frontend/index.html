@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="./assets/images/question.png" />
+    <title>O que você prefere?</title>
+
+    <!-- Style -->
+    <link rel="stylesheet" href="./assets/styles/style.css" />
+    <!-- Axios -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>    
+    <main>
+        <h1>O que você prefere?</h1>
+        <p class="message-success"></p>
+        
+        <div class="container-options">
+            <section class="option-first">
+                <h2>Primeira Opção</h2>
+                <p class="percentage-first"></p>
+            </section>
+
+            <section class="option-second">
+                <h2>Segunda Opção</h2>
+                <p class="percentage-second"></p>
+            </section>
+        </div>
+
+        <!-- Adicionar contagem regressiva -->
+        <p>O próximo desafio estará disponível em <span class="timer">02:00:00</span>!</p>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por <a href="https://www.linkedin.com/in/yuri-aguiar-14a1331a5/" target="_blank" rel="noopener noreferrer">Yuri Aguiar</a>.</p>
+    </footer>
+
+    <script src="./assets/scripts/vote.js"></script>
+    <script src="./assets/scripts/timer.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root {
+    --blue: #08D9D6;
+    --black: #252A34;
+    --pink: #FF2E63;
+    --grey: #EAEAEA;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: var(--black);
+    font-family: "Poppins", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Main */
+main {
+    text-align: center;
+    gap: 1.5rem;
+    width: 100vw;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+main .container-options {
+    gap: .5rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+main .option-first,
+main .option-second {
+    width: 400px;
+    height: 170px;
+    border-radius: 5px;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+main .option-first {
+    background-color: var(--blue);
+}
+
+main .option-second {
+    background-color: var(--pink);
+}
+
+/* Footer */
+footer {
+    padding: 8px;
+    width: 100%;
+    text-align: center;
+    bottom: 0;
+    position: fixed;
+}
+
+footer a {
+    color: var(--pink);
+}
